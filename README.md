@@ -12,9 +12,7 @@
 🛡️ CTF Player | Digital Forensics Examiner 🛡️
 </h4>
 
-<p style="margin-top: 60px;">
-<img src="https://camo.githubusercontent.com/d103549f386ae7eff7c1a6c23b3d5c49f38bb72da254e066734b30760b80b505/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4a4b6f365035517975466b75684c6c6656712f67697068792e676966" width="250" alt="Palestine Flag"/>
-</p>
+
 
 ---
 
