@@ -350,9 +350,9 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 
 ### The technologies behind my work.
 
-</div>
+</div align="center">
 
-<table>
+<table  align="center">
 <tr>
 <td width="50%" valign="top">
 
@@ -406,7 +406,10 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=DoaaAbdallah1&hide_border=true&background=080B16&ring=A3E635&fire=8B5CF6&currStreakLabel=A3E635&sideLabels=E2E8F0&dates=94A3B8"/>
+<img
+  width="95%"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=DoaaAbdallah1&hide_border=true&background=080B16&ring=A3E635&fire=8B5CF6&currStreakLabel=A3E635&currStreakNum=FFFFFF&sideLabels=E2E8F0&sideNums=FFFFFF&dates=94A3B8&stroke=4C1D95"
+/>
 
 <br/><br/>
 
