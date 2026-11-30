@@ -1,45 +1,39 @@
 <div align="center">
 
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=300&color=0:080B16,25:172554,55:4C1D95,80:6D28D9,100:84CC16&text=DOAA%20ABDALLAH&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=FLUTTER%20DEVELOPER%20%7C%20MOBILE%20APPLICATIONS&descSize=17&descColor=E2E8F0&descAlignY=58&animation=fadeIn&stroke=84CC16&strokeWidth=1"
+  src="https://capsule-render.vercel.app/api?type=waving&height=320&color=0:F3C6CE,35:CE8491,70:A94F66,100:3B1C27&text=DOAA%20ABDALLAH&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=%E2%9C%A6%20FLUTTER%20DEVELOPER%20%E2%9C%A6%20MOBILE%20APPLICATIONS&descSize=17&descColor=FFE4E9&descAlignY=57&animation=twinkling&stroke=FFE4E9&strokeWidth=1"
   width="100%"
   alt="Doaa Abdallah - Flutter Developer"
 />
 
-<br/>
-
-# Turning Ideas Into Interactive Mobile Experiences.
-
-**Flutter Developer | Computer Science Graduate**
-
-I build beautiful, responsive, and maintainable mobile applications with Flutter & Dart.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=C2566F&center=true&vCenter=true&width=700&lines=Turning+ideas+into+interactive+mobile+experiences;Flutter+%26+Dart+Developer;Clean+Architecture+Enthusiast;Always+Learning+%26+Building"/>
 
 <br/>
 
 <a href="https://github.com/DoaaAbdallah1">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-111827?style=for-the-badge&logo=github&logoColor=84CC16"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 <a href="https://linkedin.com/in/doaa-abdallah-199593262/">
-  <img src="https://img.shields.io/badge/LINKEDIN-312E81?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-A94F66?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://wa.me/201501147373">
   <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 <a href="mailto:dabdallh20@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL-CE8491?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=900&color=A3E635&center=true&vCenter=true&width=650&lines=Flutter+%26+Dart+Developer;Clean+Architecture+Enthusiast;Building+Responsive+Mobile+Apps;UI+%2F+UX+Implementation;Always+Learning+%26+Building"/>
+<img src="https://komarev.com/ghpvc/?username=DoaaAbdallah1&label=PROFILE+VIEWS&color=CE8491&style=for-the-badge&labelColor=6B2D3E"/>
 
-<br/>
+<br/><br/>
 
-<sub>📍 Egypt &nbsp; • &nbsp; Open to Opportunities &nbsp; • &nbsp; Passionate About Mobile Development</sub>
+<sub>📍 Egypt &nbsp; ✦ &nbsp; Open to Opportunities &nbsp; ✦ &nbsp; Computer Science Graduate</sub>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
@@ -53,14 +47,14 @@ Hi! I'm **Doaa Abdallah**, a Computer Science graduate and Flutter Developer.
 
 I enjoy transforming ideas and designs into real mobile applications. I care about writing clean, maintainable code, building intuitive interfaces, and creating smooth user experiences.
 
-- 📱 Developing cross-platform mobile applications using Flutter and Dart.
-- 🏗️ Applying Clean Architecture and MVVM principles.
-- 🎨 Building responsive and interactive user interfaces.
-- 🔌 Integrating REST APIs and Firebase services.
-- ⚡ Exploring custom animations and advanced Flutter techniques.
-- 📚 Continuously learning and improving my development skills.
+* 📱 Developing cross-platform mobile applications using Flutter and Dart.
+* 🏗️ Applying Clean Architecture and MVVM principles.
+* 🎨 Building responsive and interactive user interfaces.
+* 🔌 Integrating REST APIs and Firebase services.
+* ⚡ Exploring custom animations and advanced Flutter techniques.
+* 📚 Continuously learning and improving my development skills.
 
----
+<br/>
 
 <div align="center">
 
@@ -70,7 +64,7 @@ I enjoy transforming ideas and designs into real mobile applications. I care abo
 
 </div>
 
-### ✳ FEATURED PROJECTS
+<br/>
 
 <table>
 <tr>
@@ -78,9 +72,9 @@ I enjoy transforming ideas and designs into real mobile applications. I care abo
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-84CC16?style=for-the-badge&labelColor=111827"/>
+<img src="https://img.shields.io/badge/✦%20FEATURED-F3C6CE?style=for-the-badge&labelColor=6B2D3E"/>
 
-# ADVANCED SETTINGS APP
+# ⚙️ ADVANCED SETTINGS APP
 
 **A smarter way to manage application preferences.**
 
@@ -88,7 +82,7 @@ I enjoy transforming ideas and designs into real mobile applications. I care abo
 
 A flexible settings application built around a draft-and-review workflow. Users can preview their changes before deciding to save or discard them.
 
-**Key Features**
+**✨ Key Features**
 
 - Live previews for settings changes.
 - Review, save, and discard workflow.
@@ -97,17 +91,17 @@ A flexible settings application built around a draft-and-review workflow. Users 
 - Seven languages, including Arabic.
 - Local persistence using SharedPreferences.
 
-**Engineering Highlights**
+**🛠 Engineering Highlights**
 
 `Provider` `Clean Architecture` `SOLID` `Repository Pattern` `SharedPreferences`
 
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/advanced_settings_app">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-111827?style=for-the-badge&logo=github&logoColor=84CC16"/>
+  <img src="https://img.shields.io/badge/VIEW%20SOURCE-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 <a href="https://github.com/user-attachments/assets/146f2183-b21b-46ef-9eb6-68cef65b95d2">
-  <img src="https://img.shields.io/badge/WATCH%20DEMO-312E81?style=for-the-badge&logo=youtube&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-A94F66?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 </div>
@@ -120,9 +114,9 @@ A flexible settings application built around a draft-and-review workflow. Users 
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/02-8B5CF6?style=for-the-badge&labelColor=111827"/>
+<img src="https://img.shields.io/badge/✦%2002-CE8491?style=for-the-badge&labelColor=6B2D3E"/>
 
-## SPACE APP
+## 🪐 SPACE APP
 
 <sub>INTERACTIVE SOLAR SYSTEM EXPLORER</sub>
 
@@ -130,22 +124,18 @@ A flexible settings application built around a draft-and-review workflow. Users 
 
 Explore the Sun and eight planets through an interactive mobile experience.
 
-**Highlights**
-
 - Interactive planet models.
 - Swipe navigation using PageView.
 - Planet information and statistics.
 - Previous and next navigation.
 - Detailed planetary information.
 
-**Stack**
-
 `Flutter` `Dart` `PageView` `3D Models`
 
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/space_app">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111827?style=for-the-badge&logo=github&logoColor=8B5CF6"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6B2D3E?style=for-the-badge&logo=github&logoColor=CE8491"/>
 </a>
 
 </div>
@@ -156,9 +146,9 @@ Explore the Sun and eight planets through an interactive mobile experience.
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/03-84CC16?style=for-the-badge&labelColor=111827"/>
+<img src="https://img.shields.io/badge/✦%2003-F3C6CE?style=for-the-badge&labelColor=6B2D3E"/>
 
-## PIXEL FLOW
+## 🎨 PIXEL FLOW
 
 <sub>INTERACTIVE DIGITAL ART STUDIO</sub>
 
@@ -166,25 +156,21 @@ Explore the Sun and eight planets through an interactive mobile experience.
 
 A creative LED dot-grid drawing application that turns touch gestures into glowing digital artwork.
 
-**Highlights**
-
 - Interactive drawing with touch gestures.
 - Neon color palette.
 - CustomPainter glowing effects.
 - Export artwork as PNG.
 - Save and share creations.
 
-**Stack**
-
 `Flutter` `CustomPainter` `Dart` `Share Plus`
 
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/Pixel-Flow">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-111827?style=for-the-badge&logo=github&logoColor=84CC16"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 <a href="https://github.com/user-attachments/assets/b47f20db-6136-4f22-aee4-c171f337765f">
-  <img src="https://img.shields.io/badge/WATCH%20DEMO-312E81?style=for-the-badge&logo=youtube&logoColor=white"/>
+  <img src="https://img.shields.io/badge/WATCH%20DEMO-A94F66?style=for-the-badge&logo=youtube&logoColor=white"/>
 </a>
 
 </div>
@@ -193,15 +179,19 @@ A creative LED dot-grid drawing application that turns touch gestures into glowi
 </tr>
 </table>
 
----
+<br/>
+
+<div align="center">
 
 ### ✳ MORE APPLICATIONS
+
+</div>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 04 / FACEBOOK UI
+### 💬 04 · FACEBOOK UI
 
 A Facebook-inspired interface with a dynamic social feed and reusable components.
 
@@ -218,7 +208,7 @@ A Facebook-inspired interface with a dynamic social feed and reusable components
 
 <td width="50%" valign="top">
 
-### 05 / PIZZA APP
+### 🍕 05 · PIZZA APP
 
 An animated food application UI focused on interactive product browsing.
 
@@ -238,7 +228,7 @@ An animated food application UI focused on interactive product browsing.
 <tr>
 <td width="50%" valign="top">
 
-### 06 / CONTACT APP
+### 📇 06 · CONTACT APP
 
 A contact management application with interactive contact operations.
 
@@ -255,7 +245,7 @@ A contact management application with interactive contact operations.
 
 <td width="50%" valign="top">
 
-### 07 / TIC TAC TOE
+### ⭕ 07 · TIC TAC TOE
 
 A two-player mobile game with score tracking and timed rounds.
 
@@ -275,7 +265,7 @@ A two-player mobile game with score tracking and timed rounds.
 <tr>
 <td width="50%" valign="top">
 
-### 08 / AUTHENTICATION UI
+### 🔐 08 · AUTHENTICATION UI
 
 A modern login and registration experience.
 
@@ -286,17 +276,13 @@ A modern login and registration experience.
 
 `Flutter` `Dart` `Custom Widgets`
 
-<a href="https://github.com/DoaaAbdallah1/Login-Register-App-UI">↗ View Repository</a>
-
-<br/>
-
-<a href="https://youtu.be/g-TXl39xPi0">▶ Watch Demo</a>
+<a href="https://github.com/DoaaAbdallah1/Login-Register-App-UI">↗ View Repository</a> &nbsp;•&nbsp; <a href="https://youtu.be/g-TXl39xPi0">▶ Watch Demo</a>
 
 </td>
 
 <td width="50%" valign="top">
 
-### 09 / WHATSAPP UI
+### 🟢 09 · WHATSAPP UI
 
 A responsive WhatsApp-inspired chat interface.
 
@@ -316,7 +302,7 @@ A responsive WhatsApp-inspired chat interface.
 <tr>
 <td colspan="2">
 
-### 10 / ISLAMI APP
+### 🌙 10 · ISLAMI APP
 
 An Islamic mobile application built with Flutter, featuring Quran-related screens and an organized interface.
 
@@ -325,7 +311,7 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/islami-app">
-  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=84CC16"/>
+  <img src="https://img.shields.io/badge/VIEW%20REPOSITORY-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 
 </div>
@@ -337,12 +323,12 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-84CC16?style=for-the-badge&logo=github&logoColor=111827"/>
+  <img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-CE8491?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
@@ -350,21 +336,31 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 
 ### The technologies behind my work.
 
-</div align="center">
+<br/>
 
-<table  align="center">
+<img src="https://img.shields.io/badge/Flutter-CE8491?style=for-the-badge&logo=flutter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Dart-A94F66?style=for-the-badge&logo=dart&logoColor=white"/>
+<img src="https://img.shields.io/badge/Firebase-6B2D3E?style=for-the-badge&logo=firebase&logoColor=F3C6CE"/>
+<img src="https://img.shields.io/badge/Android%20Studio-CE8491?style=for-the-badge&logo=androidstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-A94F66?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-6B2D3E?style=for-the-badge&logo=git&logoColor=F3C6CE"/>
+<img src="https://img.shields.io/badge/GitHub-CE8491?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-A94F66?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Figma-6B2D3E?style=for-the-badge&logo=figma&logoColor=F3C6CE"/>
+
+</div>
+
+<br/>
+
+<table align="center">
 <tr>
 <td width="50%" valign="top">
 
-**MOBILE DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio&theme=dark"/>
-
-**STATE MANAGEMENT**
+**🧠 STATE MANAGEMENT**
 
 `Provider` `BLoC` `Cubit`
 
-**ARCHITECTURE**
+**🏗 ARCHITECTURE**
 
 `Clean Architecture` `MVVM`
 
@@ -374,25 +370,19 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 
 <td width="50%" valign="top">
 
-**BACKEND & NETWORKING**
-
-<img src="https://skillicons.dev/icons?i=firebase,postman&theme=dark"/>
+**🔌 NETWORKING**
 
 `Dio` `REST APIs` `JSON`
 
-**LOCAL STORAGE**
+**💾 LOCAL STORAGE**
 
 `SharedPreferences` `Secure Storage`
-
-**TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark"/>
 
 </td>
 </tr>
 </table>
 
----
+<br/>
 
 <div align="center">
 
@@ -400,24 +390,21 @@ An Islamic mobile application built with Flutter, featuring Quran-related screen
 
 <sub>MY DEVELOPMENT ACTIVITY & OPEN SOURCE JOURNEY.</sub>
 
-<br/><br/>
+<br/>
 
-<img width="95%" src="https://github-readme-stats.vercel.app/api?username=DoaaAbdallah1&show_icons=true&hide_border=true&bg_color=080B16&title_color=A3E635&icon_color=8B5CF6&text_color=E2E8F0&rank_icon=github"/>
-
-<br/><br/>
-
-<img
-  width="95%"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=DoaaAbdallah1&hide_border=true&background=080B16&ring=A3E635&fire=8B5CF6&currStreakLabel=A3E635&currStreakNum=FFFFFF&sideLabels=E2E8F0&sideNums=FFFFFF&dates=94A3B8&stroke=4C1D95"
-/>
+<img width="95%" src="https://github-readme-stats.vercel.app/api?username=DoaaAbdallah1&show_icons=true&hide_border=true&bg_color=3B1C27&title_color=F3C6CE&icon_color=CE8491&text_color=FFE4E9&rank_icon=github"/>
 
 <br/><br/>
 
-<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoaaAbdallah1&layout=compact&hide_border=true&bg_color=080B16&title_color=A3E635&text_color=E2E8F0"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=DoaaAbdallah1&hide_border=true&background=3B1C27&ring=F3C6CE&fire=CE8491&currStreakLabel=F3C6CE&currStreakNum=FFFFFF&sideLabels=FFE4E9&sideNums=FFFFFF&dates=D9A5B0&stroke=A94F66"/>
+
+<br/><br/>
+
+<img width="65%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DoaaAbdallah1&layout=compact&hide_border=true&bg_color=3B1C27&title_color=F3C6CE&text_color=FFE4E9"/>
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
@@ -436,23 +423,21 @@ I'm focused on developing production-ready Flutter applications, improving softw
 <br/>
 
 <a href="mailto:dabdallh20@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL%20ME-84CC16?style=for-the-badge&logo=gmail&logoColor=111827"/>
+  <img src="https://img.shields.io/badge/EMAIL%20ME-CE8491?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://linkedin.com/in/doaa-abdallah-199593262/">
-  <img src="https://img.shields.io/badge/LINKEDIN-312E81?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LINKEDIN-A94F66?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://wa.me/201501147373">
   <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 <a href="https://github.com/DoaaAbdallah1">
-  <img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=84CC16"/>
+  <img src="https://img.shields.io/badge/GITHUB-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:84CC16,50:312E81,100:080B16"/>
-
-**DESIGN WITH PURPOSE. BUILD WITH PASSION.**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=160&section=footer&color=0:F3C6CE,35:CE8491,70:A94F66,100:3B1C27&text=DESIGN%20WITH%20PURPOSE.%20BUILD%20WITH%20PASSION.&fontSize=18&fontColor=FFFFFF&fontAlignY=68"/>
 
 <sub>© 2026 Doaa Abdallah</sub>
 
