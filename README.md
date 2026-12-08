@@ -10,9 +10,7 @@
 
 <br/>
 
-<a href="https://github.com/DoaaAbdallah1">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
-</a>
+
 <a href="https://linkedin.com/in/doaa-abdallah-199593262/">
   <img src="https://img.shields.io/badge/LINKEDIN-A94F66?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
@@ -20,8 +18,9 @@
   <img src="https://img.shields.io/badge/WHATSAPP-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
 </a>
 <a href="mailto:dabdallh20@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-CE8491?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/EMAIL%20ME-CE8491?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 
 <br/><br/>
 
