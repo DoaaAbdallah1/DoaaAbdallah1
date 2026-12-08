@@ -97,7 +97,7 @@ A flexible settings application built around a draft-and-review workflow. Users 
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/advanced_settings_app">
-  <img src="https://img.shields.io/badge/VIEW%20SOURCE-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 <a href="https://github.com/user-attachments/assets/146f2183-b21b-46ef-9eb6-68cef65b95d2">
   <img src="https://img.shields.io/badge/WATCH%20DEMO-A94F66?style=for-the-badge&logo=youtube&logoColor=white"/>
@@ -134,7 +134,7 @@ Explore the Sun and eight planets through an interactive mobile experience.
 <div align="center">
 
 <a href="https://github.com/DoaaAbdallah1/space_app">
-  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6B2D3E?style=for-the-badge&logo=github&logoColor=CE8491"/>
+  <img src="https://img.shields.io/badge/VIEW%20PROJECT-6B2D3E?style=for-the-badge&logo=github&logoColor=F3C6CE"/>
 </a>
 
 </div>
